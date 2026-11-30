@@ -1989,5 +1989,13 @@ Claude Code: Hit Enter to queue up additional messages while Claude is working.
 
 [fragile or not](https://news.ycombinator.com/item?id=50438318)
 
+[delete most of your docs](https://www.youtube.com/shorts/Fj8DKMbdIzU). [kill your MEMORY.md](https://www.youtube.com/shorts/A0scuiiGBC4). [
+How To De-Slop A Codebase Ruined By AI (with one skill)](https://www.youtube.com/watch?v=3MP8D-mdheA). [more](https://www.youtube.com/watch?v=6AgndHSkHFI). [do you need human review?](https://www.youtube.com/shorts/Yn8h5Ip-L9c).
+
+[communication rules](https://bsky.app/profile/daniloc.xyz/post/3n3kquydrt22l)
+
+
+
+
 
 

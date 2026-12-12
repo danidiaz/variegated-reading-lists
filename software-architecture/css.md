@@ -900,6 +900,8 @@ https://stackoverflow.com/questions/1664049/can-i-force-a-page-break-in-html-pri
 
 [CSS properties you should know for better text designs](https://news.ycombinator.com/item?id=49261417)
 
+[where and specificity](https://www.youtube.com/shorts/P-XIAIjGkf4)
+
 
 
 

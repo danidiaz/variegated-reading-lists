@@ -1994,6 +1994,8 @@ How To De-Slop A Codebase Ruined By AI (with one skill)](https://www.youtube.com
 
 [communication rules](https://bsky.app/profile/daniloc.xyz/post/3n3kquydrt22l)
 
+[streaming](https://www.youtube.com/shorts/C9qjWgh7aEE)
+
 
 
 

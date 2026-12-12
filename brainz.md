@@ -1996,7 +1996,7 @@ How To De-Slop A Codebase Ruined By AI (with one skill)](https://www.youtube.com
 
 [streaming](https://www.youtube.com/shorts/C9qjWgh7aEE)
 
-
+[One-shot fifteen minute game creation as an AI benchmark](https://news.ycombinator.com/item?id=50864361)
 
 
 

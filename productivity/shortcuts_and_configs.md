@@ -1025,4 +1025,6 @@ claude / tmux
 
 [make TMUX the OS](https://matduggan.com/what-does-my-dream-os-ui-look-like/). [hn](https://news.ycombinator.com/item?id=49937540).
 
+[GIMP: move text annoying gotcha](https://superuser.com/questions/839650/how-to-move-an-inserted-text-box-in-gimp)
+
 

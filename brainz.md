@@ -1998,6 +1998,8 @@ How To De-Slop A Codebase Ruined By AI (with one skill)](https://www.youtube.com
 
 [One-shot fifteen minute game creation as an AI benchmark](https://news.ycombinator.com/item?id=50864361)
 
+[Claude Code bloated configuration](https://www.youtube.com/shorts/oLx4yCbeklQ)
+
 
 
 

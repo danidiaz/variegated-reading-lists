@@ -833,5 +833,7 @@ https://news.ycombinator.com/item?id=25061901
 
 [Time-of-check to time-of-use](https://en.wikipedia.org/wiki/Time-of-check_to_time-of-use)
 
+[consistency for mere mortals](https://www.youtube.com/watch?v=aQ-2BofcyI4)
+
 
 

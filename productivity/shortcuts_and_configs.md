@@ -1027,4 +1027,6 @@ claude / tmux
 
 [GIMP: move text annoying gotcha](https://superuser.com/questions/839650/how-to-move-an-inserted-text-box-in-gimp)
 
+[alexa reading kindle books](https://bsky.app/profile/diazcarrete.bsky.social/post/3n5n6znwrlk2d) ["Alexa, stop reading in one minute"](https://www.amazon.com/gp/help/customer/display.html?nodeId=GFLNSCCV7ELR9SF5)
+
 

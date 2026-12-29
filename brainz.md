@@ -2000,6 +2000,6 @@ How To De-Slop A Codebase Ruined By AI (with one skill)](https://www.youtube.com
 
 [Claude Code bloated configuration](https://www.youtube.com/shorts/oLx4yCbeklQ)
 
-
+[well-defined folders](https://bsky.app/profile/besttrousers.bsky.social/post/3n5tdwf3f722d)
 
 

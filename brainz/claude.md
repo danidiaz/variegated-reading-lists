@@ -9,5 +9,9 @@
 
 [programming with Claude playlist](https://www.reddit.com/r/ClaudeAI/comments/1vw0osz/anthropic_uploaded_8_hours_of_talks_from_code_w/)
 
+```
+/doctor prompt-audit
+```
+
 
 

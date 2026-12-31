@@ -1188,4 +1188,6 @@ Complex Data Structures](http://files.b-studios.de/master-thesis.pdf)
 
 [dead code shouldn't exist](https://tkdodo.eu/blog/dead-code-shouldnt-exist)
 
+[@columnar.tech's ADBC ](https://bsky.app/profile/mschav.bsky.social/post/3n5t6aezr322a)
+
 

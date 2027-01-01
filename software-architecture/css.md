@@ -902,7 +902,9 @@ https://stackoverflow.com/questions/1664049/can-i-force-a-page-break-in-html-pri
 
 [where and specificity](https://www.youtube.com/shorts/P-XIAIjGkf4)
 
+[dvh](https://www.youtube.com/shorts/0-WRRh3ZXhw)
 
+[Stop using min-width in your media queries](https://www.youtube.com/watch?v=zS_K-bfpQfk)
 
 
 

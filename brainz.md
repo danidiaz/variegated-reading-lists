@@ -2002,4 +2002,6 @@ How To De-Slop A Codebase Ruined By AI (with one skill)](https://www.youtube.com
 
 [well-defined folders](https://bsky.app/profile/besttrousers.bsky.social/post/3n5tdwf3f722d)
 
+[Doing more with less in the age of AI](https://lobste.rs/s/uhjlwk/doing_more_with_less_age_ai)
+
 

@@ -968,6 +968,8 @@ it is advised to work with non-indexed terms and to use separate proofs of typin
 
 [agda rocq lean](https://hachyderm.io/@jonmsterling@mathstodon.xyz/117129862183695633)
 
+[building a lil proof checker](https://bernsteinbear.com/blog/tiny-proof/)
+
 
 
 

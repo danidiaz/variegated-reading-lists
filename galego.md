@@ -96,6 +96,6 @@
 
 > Insisto sempre en que no galego non existe unha correlación exacta entre escrita e pronuncia. Hai varios casos: Para lese pra cando é preposición; verea lese vrea; verán lese vran; sacar a lingua lese saca-la lingua; todos os lese tódolos…
 
-[De 'llo' e 'llelo'](https://ciberdubidas.blogspot.com/2011/04/de-llo-e-llelo.html)
+[De 'llo' e 'llelo'](https://ciberdubidas.blogspot.com/2011/04/de-llo-e-llelo.html). [video](https://www.youtube.com/watch?v=x4dpaTPtdEk).
 
 
